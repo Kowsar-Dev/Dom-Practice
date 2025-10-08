@@ -1,21 +1,30 @@
-*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
 
-*body{
-    background-color: white;
-    color: black;
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    transition: 0.05s;
+*body {
+  background-color: white;
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  transition: 0.05s;
 }
-h1{
-    text-align: center;
-    font-family: sans-serif;
+h1 {
+  text-align: center;
+  font-family: sans-serif;
 }
-.darkMode{
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+/* Task Number 1 */
+
+/* .darkMode{
     background-color: rgb(32, 32, 41);
     color: white;
 }
@@ -24,4 +33,275 @@ h1{
 button{
     padding: 4px 28px;
     border-radius: 20px;
+} */
+
+/* Task Number 2 */
+
+/* input {
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 18px;
+  margin-top: 20px;
 }
+
+h2 {
+  margin-top: 20px;
+  color: #181b1a;
+  transition: 0.3s;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+} */
+
+/* Task Number 3 */
+
+/* 
+.imagecontain{
+   height: 400px;
+   width: 600px;
+}
+img{
+    height: 400px;
+    width: auto;
+    margin-top: 100px;
+    border-radius: 20px;
+
+}
+button{
+    padding: 4px 28px;
+    border-radius: 20px;
+} */
+
+/* Task Number 4 */
+
+/* form { max-width: 420px; margin-top: 180px; }
+    label { display: block; margin-bottom: 8px; font-weight: 600; }
+    input[type="email"] {
+      width: 100%;
+      padding: 8px 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+
+   
+    .error {
+      margin-top: 6px;
+      font-size: 14px;
+      color: #b00020;             
+      background-color: #ffecec;  
+      padding: 6px 8px;
+      border-radius: 6px;
+      display: none;              
+    }
+
+    .invalid {
+      border-color: #b00020;
+      box-shadow: 0 0 0 3px rgba(176,0,32,0.08);
+    }
+
+    button {
+      margin-top: 12px;
+      padding: 8px 12px;
+      font-size: 16px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      background: #0b69ff;
+      color: white;
+    } */
+
+/* Task Number 5 */
+/* 
+textarea{
+  width: 400px;
+  height: 140px;
+  margin-top: 60px;
+  border-radius: 8px;
+  outline: none;
+  padding: 14px;
+  font-family: sans-serif;
+  font-size: 0.9rem;
+}
+p{
+  margin-top: 10px;
+  font: 1em sans-serif;
+}
+.red{
+  color:red
+} */
+
+/* .mainDiv {
+  max-width: 600px;
+  border-radius: 10px;
+  margin-top: 80px;
+ 
+}
+
+.item {
+  border-bottom: red;
+}
+.question {
+  
+  font-size: 24px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+
+.ans {
+  padding: 10px;
+  border-radius: 15px 20px;
+  display: none;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.active .ans {
+  display: block;
+} */
+
+/*  7 NUMBER TASK */
+
+/* .cart {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+
+.cart i {
+  font-size: 50px;
+  margin-top: 40px;
+  color: rgb(0, 0, 0);
+}
+
+.cart-count {
+  margin-top: 40px;
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: red;
+  color: white;
+  border-radius: 50%;
+  padding: 5px 10px;
+  font-size: 14px;
+}
+
+.product {
+  display: inline-block;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 10px;
+  width: 200px;
+}
+
+button {
+  background: #007bff;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #0056b3;
+} */
+
+
+/*  8 NUMBER TASK */
+
+/* body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  text-align: center;
+  padding: 50px;
+}
+h1{
+  margin-top: 40px;
+}
+.product {
+  position: relative;
+  display: inline-block;
+  margin: 20px;
+}
+
+.product img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transfrom 0.3s;
+}
+
+.product img:hover {
+  transform: scale(1.03);
+}
+
+.tooltip {
+  width: 220px;
+  background: #333;
+  color: #fff;
+  text-align: left;
+  border-radius: 10px;
+  padding: 10px;
+  position: absolute;
+  bottom: 110%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s, visibility 0.3s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  font-size: 14px;
+}
+
+.product:hover .tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+
+.tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: #333 transparent transparent transparent;
+} */
+
+ul {
+      list-style: none;
+      padding: 0;
+      max-width: 400px;
+      margin: 20px auto;
+    }
+ 
+    li {
+      background: white;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+ 
+    li:hover {
+      background: #e6f0ff;
+    }
+ 
+    input.edit-input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+      font-size: 16px;
+    }

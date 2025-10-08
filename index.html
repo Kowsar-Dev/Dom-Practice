@@ -1,23 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script type="module" src="main.js"></script>
-    <link rel="stylesheet" href="style.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
     <title>Document</title>
-</head>
-<body>
+  </head>
+  <body>
     <main>
-        <section>
-            <div>
-                <h1>Dom_Practice </h1>
-                <!-- <h2> Task Number 1 </h2> -->
-                <button id="btn">Dark</button>
-            </div>
-        </section>
-    </main>
+      <section>
+        <div class="main">
+          <h1>Dom_Practice</h1>
+          <!-- <h2> Task Number 1 </h2> -->
 
-    
-</body>
+          <!-- <button id="btn">Dark</button> -->
+
+          <!-- <h2> Task Number 2 </h2> -->
+
+          <!-- <input type="text" id="inputName" placeholder="Enter your name">
+                  <h2 id="showinput">Hello</h2> -->
+
+          <!-- <h2> Task Number 3 </h2> -->
+          <!-- <div class="imagecontain">
+            
+          <img id="imageGallery"
+            src="https://images.unsplash.com/photo-1738475789024-62044a27b25c?q=80&w=725&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt=""
+          />
+
+          <button id="prebtn"> previous</button>
+          <button id="nextbtn">Next</button>
+          </div> -->
+
+          <!-- <h2> Task Number 4 </h2> -->
+
+          <!-- <form id="contactForm" novalidate>
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              aria-describedby="emailError"
+            />
+
+            <div
+              id="emailError"
+              class="error"
+              role="alert"
+              aria-live="assertive"
+            ></div>
+
+            <button type="submit">Submit</button>
+          </form> -->
+
+          <!-- <h2>Task Number 5 </h2> -->
+
+          <!-- <textarea name="" id="commentArea" placeholder="Your Precious Comment"></textarea>
+          <p id="words">240 Characters remaining</p> -->
+
+          <!-- <h2>Task Number 6 </h2> -->
+
+          <!-- <div class="mainDiv">
+            <div class="items">
+              <div class="question">what's javascript?</div>
+              <div class="ans">Javascript is a program language.</div>
+            </div>
+
+            <div class="items">
+              <div class="question">what's Python?</div>
+              <div class="ans">Python is a program language.</div>
+            </div>
+
+            <div class="items">
+              <div class="question">what's CSS?</div>
+              <div class="ans">CSS_____Cascading Style Sheets.</div>
+            </div>
+
+            <div class="items">
+              <div class="question">what's HTML?</div>
+              <div class="ans">HTML_____Hyper Text Markup Language.</div>
+            </div>
+            
+          </div> -->
+
+          <!-- <h2>Task Number 7 </h2> -->
+
+          <!-- <div class="cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </div>
+
+          <div class="product">
+            <h3>Product 1</h3>
+            <button class="add-btn">Add to Cart</button>
+          </div>
+
+          <div class="product">
+            <h3>Product 2</h3>
+            <button class="add-btn">Add to Cart</button>
+          </div>
+
+          <div class="product">
+            <h3>Product 3</h3>
+            <button class="add-btn">Add to Cart</button>
+          </div> -->
+
+          <!-- <h2>Task Number 8 </h2> -->
+
+          <!-- <h1> Product Gallery
+          </h1>
+         <div>
+            <div class="product">
+            <img src="https://images.unsplash.com/photo-1657560566744-06d0b69f6647?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Product 1" />
+            <div class="tooltip">
+              <strong>Product 1</strong><br />
+              Price: $49.99<br />
+              High quality cotton t-shirt.<br />
+              Available in all sizes.
+            </div>
+          </div>
+
+          <div class="product">
+            <img src="https://plus.unsplash.com/premium_photo-1679913792906-13ccc5c84d44?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Product 2" />
+            <div class="tooltip">
+              <strong>Product 2</strong><br />
+              Price: $79.99<br />
+              Stylish and comfortable shoes.<br />
+              Limited stock available!
+            </div>
+          </div>
+
+          <div class="product">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Product 3" />
+            <div class="tooltip">
+              <strong>Product 3</strong><br />
+              Price: $99.99<br />
+              Premium quality backpack.<br />
+              Free shipping worldwide.
+            </div>
+          </div>
+         </div>
+         -->
+          <h2>📝 To-Do List (Double Click to Edit)</h2>
+          <ul id="todoList">
+            <li>Learn JavaScript</li>
+            <li>Practice HTML & CSS</li>
+            <li>Build a Mini Project</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
