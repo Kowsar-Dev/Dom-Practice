@@ -4,19 +4,19 @@ const button = document.getElementById("btn");
 const body = document.body;
 
 button.addEventListener("click", function () {
-    body.classList.toggle("darkMode");
+  body.classList.toggle("darkMode");
 
-    if (body.classList.contains("darkMode")) {
-        button.innerHTML = "Light";
+  if (body.classList.contains("darkMode")) {
+    button.innerHTML = "Light";
 
-        button.style.backgroundColor = "#fff";
-        button.style.color = "#000";
-    } else {
-        button.innerHTML = "Dark";
+    button.style.backgroundColor = "#fff";
+    button.style.color = "#000";
+  } else {
+    button.innerHTML = "Dark";
 
-        button.style.backgroundColor = "#000";
-        button.style.color = "#fff";
-    }
+    button.style.backgroundColor = "#000";
+    button.style.color = "#fff";
+  }
 });
 
 //Task number 2
@@ -24,81 +24,77 @@ button.addEventListener("click", function () {
 const input = document.getElementById("inputName");
 const show = document.getElementById("showinput");
 
-input.addEventListener("input",function () {
-    const name =input.value.trim();
-    if(name){
-       show.textContent  = `Hello ${name}`;
-    }
-    else{
-        show.textContent  = `Hello!`;
-    }
+input.addEventListener("input", function () {
+  const name = input.value.trim();
+  if (name) {
+    show.textContent = `Hello ${name}`;
+  } else {
+    show.textContent = `Hello!`;
+  }
 });
 
 //Task number 3
 
 const images = [
-    "https://images.unsplash.com/photo-1648994594278-4bd900caed85?q=80&w=767&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "https://images.unsplash.com/photo-1648994594278-4bd900caed85?q=80&w=767&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
 
-    "https://images.unsplash.com/photo-1699588443584-269798ecd184?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "https://images.unsplash.com/photo-1728724642718-7b03846e3720?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "https://images.unsplash.com/photo-1738475789024-62044a27b25c?q=80&w=725&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-
-]
+  "https://images.unsplash.com/photo-1699588443584-269798ecd184?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "https://images.unsplash.com/photo-1728724642718-7b03846e3720?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "https://images.unsplash.com/photo-1738475789024-62044a27b25c?q=80&w=725&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+];
 
 let currentIndex = 0;
-const imageGallery = document.getElementById ("imageGallery");
+const imageGallery = document.getElementById("imageGallery");
 const preBtn = document.getElementById("prebtn");
 const nextBtn = document.getElementById("nextbtn");
 
-nextBtn.addEventListener( "click", function () {
-    currentIndex++;
-    if(currentIndex>=images.length){
-        currentIndex = 0;
-    }
-    imageGallery.src = images[currentIndex]
-
-})
-preBtn.addEventListener("click",function() {
-    currentIndex--;
-    if(currentIndex<0){
-        currentIndex = images.length-1;
-
-    }
-    imageGallery.src=images[currentIndex];
-})
+nextBtn.addEventListener("click", function () {
+  currentIndex++;
+  if (currentIndex >= images.length) {
+    currentIndex = 0;
+  }
+  imageGallery.src = images[currentIndex];
+});
+preBtn.addEventListener("click", function () {
+  currentIndex--;
+  if (currentIndex < 0) {
+    currentIndex = images.length - 1;
+  }
+  imageGallery.src = images[currentIndex];
+});
 
 // Task Number 4
 
-const form = document.getElementById('contactForm');
-    const email = document.getElementById('email');
-    const emailError = document.getElementById('emailError');
+const form = document.getElementById("contactForm");
+const email = document.getElementById("email");
+const emailError = document.getElementById("emailError");
 
-    function showError(message) {
-      emailError.textContent = message;
-      emailError.style.display = 'block';
-      email.classList.add('invalid');
-      email.setAttribute('aria-invalid', 'true');
-    }
+function showError(message) {
+  emailError.textContent = message;
+  emailError.style.display = "block";
+  email.classList.add("invalid");
+  email.setAttribute("aria-invalid", "true");
+}
 
-    function hideError() {
-      emailError.textContent = '';
-      emailError.style.display = 'none';
-      email.classList.remove('invalid');
-      email.removeAttribute('aria-invalid');
-    }
+function hideError() {
+  emailError.textContent = "";
+  emailError.style.display = "none";
+  email.classList.remove("invalid");
+  email.removeAttribute("aria-invalid");
+}
 
-    form.addEventListener('submit', function (e) {
+form.addEventListener("submit", function (e) {
+  hideError();
 
-      hideError();
+  const value = email.value.trim();
 
-      const value = email.value.trim();
-
-      if (!value) {
-        e.preventDefault();
-        showError('Email is required!');
-        email.focus();
-        return;
-      }})
+  if (!value) {
+    e.preventDefault();
+    showError("Email is required!");
+    email.focus();
+    return;
+  }
+});
 
 //Task Number 5
 
@@ -106,25 +102,24 @@ const commentBox = document.getElementById("commentArea");
 const wordsRemain = document.getElementById("words");
 const maxlength = 240;
 
-commentBox.addEventListener("input",function () {
-    const currentlength = commentBox.value.length;
-    const remaining = maxlength-currentlength;
-      if (remaining >= 0) {
-        words.textContent = `${remaining} characters remaining`;
-        words.classList.remove("red")
-      }
-      else{
-         words.textContent = `${Math.abs(remaining)} characters over limit!`;
-        words.classList.add("red");
-      }
-})
+commentBox.addEventListener("input", function () {
+  const currentlength = commentBox.value.length;
+  const remaining = maxlength - currentlength;
+  if (remaining >= 0) {
+    words.textContent = `${remaining} characters remaining`;
+    words.classList.remove("red");
+  } else {
+    words.textContent = `${Math.abs(remaining)} characters over limit!`;
+    words.classList.add("red");
+  }
+});
 
 //Task Number 6
 
 const questions = document.querySelectorAll(".question");
 
 questions.forEach((question) => {
-  question.addEventListener("click", function() {
+  question.addEventListener("click", function () {
     const openItem = document.querySelector(".faq-item.active");
 
     if (openItem && openItem !== this.parentElement) {
@@ -172,5 +167,405 @@ todoItems.forEach((item) => {
     input.addEventListener("blur", function () {
       item.textContent = this.value;
     });
+  });
+});
+
+//Task number 10
+
+const form = document.getElementById("loginForm");
+const password = document.getElementById("password");
+const errorMsg = document.getElementById("errorMsg");
+const successMsg = document.getElementById("successMsg");
+
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+  errorMsg.textContent = "";
+  successMsg.textContent = "";
+  if (password.value.length < 8) {
+    errorMsg.textContent = "Password must be at least 8 characters long!";
+  } else {
+    successMsg.textContent = "Login Successful!";
+  }
+});
+
+//Task number 11
+const commentInput = document.getElementById("commentInput");
+const postBtn = document.getElementById("postBtn");
+const commentList = document.getElementById("commentList");
+const errorMsg = document.getElementById("errorMsg");
+
+postBtn.addEventListener("click", function () {
+  const text = commentInput.value.trim();
+
+  if (text === "") {
+    errorMsg.textContent = "Please write something before posting!";
+    return;
+  }
+
+  errorMsg.textContent = "";
+
+  const newComment = document.createElement("div");
+  newComment.classList.add("comment");
+
+  const time = new Date().toLocaleString();
+  newComment.innerHTML = `
+        <p>${text}</p>
+        <div class="time">Posted at: ${time}</div>
+        <button class="delete-btn">Delete</button>
+      `;
+  commentList.prepend(newComment);
+  commentInput.value = "";
+  const deleteBtn = newComment.querySelector(".delete-btn");
+  deleteBtn.addEventListener("click", function () {
+    newComment.remove();
+  });
+});
+
+//Task number 12
+
+const removeBtn = document.querySelectorAll(".remove-btn");
+const lielem = document.querySelectorAll("li");
+
+removeBtn.forEach(function (tn) {
+  tn.addEventListener("click", function () {
+    tn.parentElement.remove();
+  });
+});
+
+//  13 NUMBER TASK
+
+const stars = document.querySelectorAll(".star");
+
+stars.forEach((star) => {
+  star.addEventListener("click", function () {
+    const rating = parseInt(star.getAttribute("data-value"));
+
+    stars.forEach((s) => s.classList.remove("gold"));
+
+    for (let i = 0; i < rating; i++) {
+      stars[i].classList.add("gold");
+    }
+  });
+});
+
+// 14 NUMBER TASK
+
+const addBtn = document.getElementById("add-expense-btn");
+const tableBody = document.querySelector("#expense-table tbody");
+
+addBtn.addEventListener("click", function () {
+  // নতুন row তৈরি
+  const newRow = document.createElement("tr");
+
+  // Date input
+  const dateCell = document.createElement("td");
+  const dateInput = document.createElement("input");
+  dateInput.type = "date";
+  dateCell.appendChild(dateInput);
+  newRow.appendChild(dateCell);
+
+  // Description input
+  const descCell = document.createElement("td");
+  const descInput = document.createElement("input");
+  descInput.type = "text";
+  descInput.placeholder = "Description";
+  descCell.appendChild(descInput);
+  newRow.appendChild(descCell);
+
+  // Amount input
+  const amountCell = document.createElement("td");
+  const amountInput = document.createElement("input");
+  amountInput.type = "number";
+  amountInput.placeholder = "Amount";
+  amountCell.appendChild(amountInput);
+  newRow.appendChild(amountCell);
+
+  // Remove button
+  const actionCell = document.createElement("td");
+  const removeBtn = document.createElement("button");
+  removeBtn.innerText = "Remove";
+  removeBtn.classList.add("remove-btn");
+  removeBtn.addEventListener("click", function () {
+    newRow.remove(); // row remove করা
+  });
+  actionCell.appendChild(removeBtn);
+  newRow.appendChild(actionCell);
+
+  // নতুন row table body তে add করা
+  tableBody.appendChild(newRow);
+});
+
+//15 NUMBER TASK
+
+const tagContainer = document.getElementById("tag-container");
+const input = document.getElementById("tag-input");
+
+input.addEventListener("keypress", function (e) {
+  if (e.key === "Enter" && input.value.trim() !== "") {
+    e.preventDefault();
+    createTag(input.value.trim());
+    input.value = "";
+  }
+});
+
+function createTag(text) {
+  const tag = document.createElement("div");
+  tag.classList.add("tag");
+  tag.innerHTML = `${text} <span>&times;</span>`;
+
+  tag.querySelector("span").addEventListener("click", function () {
+    tag.remove();
+  });
+
+  tagContainer.insertBefore(tag, input);
+}
+
+//   16  NUMBER TASK
+
+const links = document.querySelectorAll(".nav-link");
+
+links.forEach((link) => {
+  link.addEventListener("click", function () {
+    document.querySelector(".active")?.classList.remove("active");
+
+    this.classList.add("active");
+  });
+});
+
+//   17 NUMBER TASK
+
+const progressBar = document.getElementById("progress-bar");
+const progressText = document.getElementById("progress-text");
+const button = document.getElementById("complete-btn");
+
+let progress = 0;
+
+button.addEventListener("click", () => {
+  if (progress < 100) {
+    progress += 10;
+    progressBar.style.width = progress + "%";
+    progressText.textContent = `Progress: ${progress}%`;
+  } else {
+    alert("Course Completed!");
+  }
+});
+
+// 18 NUMBER TASK
+
+const passwordInput = document.getElementById("password");
+const toggleIcon = document.getElementById("toggleIcon");
+
+toggleIcon.addEventListener("click", () => {
+  if (passwordInput.type === "password") {
+    passwordInput.type = "text";
+    toggleIcon.innerHTML = '<i class="fa-solid fa-eye"></i>';
+  } else {
+    passwordInput.type = "password";
+    toggleIcon.innerHTML = '<i class="fa-solid fa-eye-slash"></i>';
+  }
+});
+
+//   19 NUMBER TASK
+
+const avatar = document.getElementById("avatar");
+const dropdown = document.getElementById("dropdownMenu");
+avatar.addEventListener("click", (e) => {
+  e.stopPropagation();
+  dropdown.style.display =
+    dropdown.style.display === "block" ? "none" : "block";
+});
+document.addEventListener("click", () => {
+  dropdown.style.display = "none";
+});
+
+//20 NUMBER TASK
+
+const sendBtn = document.getElementById("sendBtn");
+const banner = document.getElementById("messageBanner");
+
+sendBtn.addEventListener("click", () => {
+  banner.classList.add("show");
+
+  setTimeout(() => {
+    banner.classList.remove("show");
+  }, 3000);
+});
+
+//21 NUMBER TASK
+
+const searchBer = document.getElementById("searchBox");
+const contact = document.getElementById("contactList");
+const contacts = contact.querySelectorAll("li");
+
+searchBer.addEventListener("keyup", function () {
+  const filter = searchBer.value.toLowerCase().trim();
+
+  for (let i = 0; i < contacts.length; i++) {
+    const element = contacts[i].textContent.toLowerCase().trim();
+    if (element.includes(filter)) {
+      contacts[i].style.display = "";
+    } else {
+      contacts[i].style.display = "none";
+    }
+  }
+});
+
+//22 NUMBER TASK
+
+const selectAll = document.getElementById("selectAll");
+const emails = document.querySelectorAll(".email");
+
+selectAll.addEventListener("change", function () {
+  emails.forEach((email) => {
+    email.checked = selectAll.checked;
+  });
+});
+
+emails.forEach((email) => {
+  email.addEventListener("change", function () {
+    const allChecked = Array.from(emails).every((e) => e.checked);
+    selectAll.checked = allChecked;
+  });
+});
+
+// 23 NUMBER TASK
+
+const pizzaForm = document.getElementById("pizzaForm");
+const priceDisplay = document.getElementById("priceDisplay");
+
+pizzaForm.addEventListener("change", (e) => {
+  const selectedSize = e.target.value;
+
+  if (selectedSize === "Large") {
+    priceDisplay.textContent = "Price: $15.99";
+  } else if (selectedSize === "Medium") {
+    priceDisplay.textContent = "Price: $12.99";
+  } else if (selectedSize === "Small") {
+    priceDisplay.textContent = "Price: $9.99";
+  }
+});
+
+// 24 NUMBER TASK
+
+const slider = document.getElementById("volumeSlider");
+const volumeValue = document.getElementById("volumeValue");
+
+slider.addEventListener("input", () => {
+  volumeValue.textContent = slider.value;
+});
+
+// 25 NUMBER TASK
+
+const form = document.getElementById("multiStepForm");
+const steps = document.querySelectorAll(".form-step");
+let currentStep = 0;
+
+function showStep(step) {
+  steps.forEach((s, i) => {
+    s.classList.toggle("active", i === step);
+  });
+}
+
+form.addEventListener("click", (e) => {
+  if (e.target.classList.contains("next-btn")) {
+    if (currentStep < steps.length - 1) {
+      currentStep++;
+      showStep(currentStep);
+    }
+  } else if (e.target.classList.contains("prev-btn")) {
+    if (currentStep > 0) {
+      currentStep--;
+      showStep(currentStep);
+    }
+  }
+});
+
+showStep(currentStep);
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  alert("Form submitted successfully! 🎉");
+});
+
+//26 NUMBER TASK
+
+const modal = document.getElementById("modal");
+const openBtn = document.getElementById("openModalBtn");
+const closeBtn = document.getElementById("closeModal");
+
+openBtn.addEventListener("click", () => {
+  modal.style.display = "flex";
+});
+
+closeBtn.addEventListener("click", () => {
+  modal.style.display = "none";
+});
+
+modal.addEventListener("click", (e) => {
+  if (e.target === modal) {
+    modal.style.display = "none";
+  }
+});
+
+// 27 NUMBER TASK
+
+const taskList = document.getElementById("tasks");
+
+taskList.addEventListener("click", (e) => {
+  const btn = e.target.closest("button");
+  if (!btn) return;
+
+  const li = btn.closest("li");
+  if (!li) return;
+
+  if (btn.classList.contains("up")) {
+    moveUp(li);
+  } else if (btn.classList.contains("down")) {
+    moveDown(li);
+  }
+  updateButtonsState();
+});
+
+function moveUp(li) {
+  const prev = li.previousElementSibling;
+  if (prev) {
+    taskList.insertBefore(li, prev);
+  }
+}
+
+function moveDown(li) {
+  const next = li.nextElementSibling;
+  if (next) {
+    taskList.insertBefore(next, li);
+  }
+}
+
+function updateButtonsState() {
+  const items = taskList.querySelectorAll("li");
+  items.forEach((item, idx) => {
+    const upBtn = item.querySelector(".btn.up");
+    const downBtn = item.querySelector(".btn.down");
+
+    upBtn.disabled = idx === 0;
+    downBtn.disabled = idx === items.length - 1;
+  });
+}
+
+updateButtonsState();
+
+//28 NUMBER TASk
+
+const tabLinks = document.querySelectorAll(".tab-link");
+const tabContents = document.querySelectorAll(".tab-content");
+
+tabLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    // Remove 'active' class from all
+    tabLinks.forEach((btn) => btn.classList.remove("active"));
+    tabContents.forEach((content) => content.classList.remove("active"));
+
+    // Add 'active' to clicked button + corresponding tab content
+    link.classList.add("active");
+    document.getElementById(link.dataset.tab).classList.add("active");
   });
 });

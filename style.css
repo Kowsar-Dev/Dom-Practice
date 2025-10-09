@@ -213,6 +213,7 @@ button:hover {
 } */
 
 
+
 /*  8 NUMBER TASK */
 
 /* body {
@@ -277,7 +278,9 @@ h1{
   border-color: #333 transparent transparent transparent;
 } */
 
-ul {
+/*  9 NUMBER TASK */
+
+/* ul {
       list-style: none;
       padding: 0;
       max-width: 400px;
@@ -304,4 +307,736 @@ ul {
       border: 1px solid #aaa;
       border-radius: 5px;
       font-size: 16px;
+    } */
+
+/*  10 NUMBER TASK */
+
+/* form{
+      background: white;
+      padding: 30px;
+      margin-top: 40px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgb(0,0,0,0.2);
+      width: 300px;
+     }
+      h2 {
+      text-align: center;
+      color: #333;
+     }
+     input{
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+     
+     }
+ 
+     button {
+      text-align: center;
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+      cursor: pointer;
+      background-color: rgb(165, 209, 245);
     }
+ 
+     button:hover {
+      background: #18293b;
+      color: white;
+    }
+ 
+     .error {
+      color: red;
+      font-size: 14px;
+      margin-top: 5px;
+      text-align: center;
+    }
+ 
+    .success {
+      color: green;
+      text-align: center;
+    } */
+
+/*  11 NUMBER TASK */
+
+/* textarea {
+      width: 100%;
+      height: 80px;
+      padding: 10px;
+      font-size: 15px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      resize: none;
+      outline: none;
+      transition: border 0.3s;
+    }
+ 
+    textarea:focus {
+      border-color: #007bff;
+    }
+ 
+    button {
+      background: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      padding: 10px 15px;
+      margin-top: 10px;
+      cursor: pointer;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+ 
+     button:hover {
+      background: #0056b3;
+    }
+   
+    .error {
+      color: red;
+      font-size: 14px;
+      margin-top: 5px;
+    }
+ 
+    .comment-list {
+      margin-top: 25px;
+    }
+ 
+    .comment {
+      background: #f9f9f9;
+      border-left: 4px solid #007bff;
+      padding: 10px 15px;
+      margin-bottom: 10px;
+      border-radius: 5px;
+      position: relative;
+    }
+ 
+    .comment .time {
+      font-size: 12px;
+      color: #666;
+      margin-top: 5px;
+    }
+ 
+    .delete-btn {
+      position: absolute;
+      top: 8px;
+      right: 10px;
+      background: red;
+      color: white;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+      font-size: 12px;
+      padding: 3px 6px;
+      transition: 0.2s;
+    }
+ 
+    .delete-btn:hover {
+      background: darkred;
+    }  */
+
+/*  12 NUMBER TASK */
+/* 
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+  padding: 8px;
+  background-color: aqua;
+  width: 200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.remove-btn {
+  background-color: white;
+  color: red;
+  border: none;
+  padding: 2px 6px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background-color: darkred;
+  color: white;
+}
+
+li:hover {
+  background-color: antiquewhite;
+} */
+
+
+
+/*  13 NUMBER TASK */
+
+/* .star {
+  font-size: 40px;
+  color: gray;
+  cursor: pointer;
+  margin: 5px;
+  padding: 10p;
+  justify-content: center;
+}
+.star.gold {
+  color: gold;
+}
+#star-container {
+  background-color: antiquewhite;
+  margin: auto;
+  width: 236px;
+} */
+
+
+/*  14 NUMBER TASK */
+
+/* 
+
+ h2{
+  text-align: center;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  border-bottom: 1px solid red;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(169, 228, 252);
+    font-family: Arial, Helvetica, sans-serif;
+   
+   
+}
+th, td {
+    padding: 8px;
+    text-align: left;
+   
+}
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+    background-color: rgb(250, 208, 184);
+    border-radius: 10px;
+    border: none;
+   
+}
+.remove-btn {
+    background-color: rgb(253, 62, 62);
+    color: white;
+    border: none;
+    padding: 2px 6px;
+    border-radius: 3px;
+}  */
+
+
+
+/*  15 NUMBER TASK */
+
+
+/* 
+ #ag-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px;
+    border: 2px solid #ddd;
+    width: 300px;
+  }
+  .tag {
+  background-color: #007bff;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+ 
+.tag span {
+  cursor: pointer;
+  background-color: rgba(0,0,0,0.2);
+  border-radius: 50%;
+  padding: 0 5px;
+}  */
+
+/*  16 NUMBER TASK */
+ /* .navbar {
+  display: flex;
+  gap: 20px;
+  background-color: #f0f0f0;
+  padding: 10px;
+  border-radius: 8px;
+}
+ 
+.nav-link {
+  text-decoration: none;
+  color: black;
+  padding-bottom: 5px;
+  position: relative;
+  transition: color 0.3s;
+}
+ 
+.nav-link:hover {
+  color: #007bff;
+}
+ 
+.nav-link.active {
+  color: #007bff;
+  font-weight: bold;
+}
+ 
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background-color: #007bff;
+  border-radius: 2px;
+}  */
+
+/* 17 NUMBER TASK  */
+/* .progress-container {
+  width: 100%;
+  max-width: 400px;
+  height: 25px;
+  background-color: #ddd;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+ 
+.progress-bar {
+  width: 0%;
+  height: 100%;
+  background-color: #4caf50;
+  transition: width 0.4s ease;
+}
+ 
+button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+ 
+button:hover {
+  background-color: #0056b3;
+}
+ 
+#progress-text {
+  font-weight: bold;
+  margin-top: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+}  */
+
+/* 18 NUMBER TASK  */
+
+
+/* .profile-container {
+  position: absolute;
+  display: inline-block;
+}
+ 
+#avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #007bff;
+}
+.dropdown {
+  display: none;
+ 
+  right: 0;
+  margin-top: 10px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 150px;
+  overflow: hidden;
+  z-index: 100;
+}
+ 
+.dropdown ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+ 
+.dropdown li {
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-family: Arial, Helvetica, sans-serif;
+}
+ 
+.dropdown li:hover {
+  background-color: #007bff;
+  color: white;
+} */
+ 
+/* 19 NUMBER TASK  */
+ 
+/* #avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #007bff;
+}
+.dropdown {
+  display: none;
+ 
+  right: 0;
+  margin-top: 10px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 150px;
+  overflow: hidden;
+  z-index: 100;
+}
+ 
+.dropdown ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+ 
+.dropdown li {
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-family: Arial, Helvetica, sans-serif;
+}
+ 
+.dropdown li:hover {
+  background-color: #007bff;
+  color: white;
+} */
+ 
+/* 20 NUMBER TASK */
+ /* button{
+  margin-top: 60px;
+  padding: 4px 22px;
+  border: none;
+  border-radius: 12px;
+  background-color: rgb(209, 243, 243);
+ }
+ #messageBanner {
+  margin-top: 120px;
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #8ff893;
+  padding: 12px 25px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+}
+ 
+#messageBanner.show {
+  opacity:1;
+}  */
+ 
+ 
+/* 21 NUMBER TASK */
+ 
+/* #searchBox{
+  width: 250px;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 2px solid red;
+  border-radius: 10px;
+  font-size: 16px;
+}
+ 
+#contactList{
+  padding: 5px;
+  list-style: none;
+  font-family:Arial, Helvetica, sans-serif;
+  font-size: 20px ;
+ 
+}
+#contactList li:hover {
+  background-color: #f0f8ff;
+  width: 250px;
+}  */
+ 
+
+
+/* 22 NUMBER TASK */
+ 
+
+ ul {
+  list-style: none;
+  padding: 0;
+}
+ 
+li {
+  margin: 5px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ 
+input[type="checkbox"] {
+  transform: scale(1.2);
+  margin-right: 8px;
+ 
+} 
+ 
+ 
+/* 23 NUMBER TASK */
+ 
+/* label {
+  font-size: 18px;
+  margin-bottom: 5px;
+  display: block;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+ 
+#priceDisplay {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 20px;
+  color: green;
+}
+ 
+p{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+} */
+ 
+/* 24 NUMBER TASK */
+/* h2{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+label{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+input[type="range"] {
+  width: 300px;
+  margin-top: 10px;
+}
+ 
+#volumeValue {
+  font-weight: bold;
+  color: #007bff;
+ 
+} */
+ 
+/* 25 NUMBER TASK */
+/* .form-step {
+  display: none;
+}
+ 
+.form-step.active {
+  display: block;
+}
+ 
+button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+h2{
+  font-family: Arial, Helvetica, sans-serif;
+}
+h3{
+  font-family: Arial, Helvetica, sans-serif;
+}
+ 
+button:hover {
+  background-color: #0056b3;
+}
+ 
+label{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+} */
+ 
+/* 26 NUMBER TASK */
+ 
+ 
+/* .modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+ 
+h3{
+  font-family: Arial, Helvetica, sans-serif;
+}
+p{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.modal-content {
+  background-color: white;
+  padding: 20px 30px;
+  border-radius: 8px;
+  width: 350px;
+  text-align: center;
+  position: relative;
+}
+ 
+ 
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+ 
+button {
+  padding: 8px 20px;
+  margin-top: 10px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+ 
+button:hover {
+  background-color: #0056b3;
+}
+ 
+input[type="email"] {
+  width: 80%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+} */
+ 
+/* 27 NUMBER TASK */
+ 
+ /* body { font-family: Arial, sans-serif; padding: 30px; background:#93a7c5;}
+ h2{
+  color: aqua;
+ }
+ 
+ #task{
+  list-style: none;
+  padding: 0;
+  max-width: 480px;
+  margin-top: 12px ;
+ }
+ #task{
+   display:flex;
+      align-items:center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      background: white;
+      border-radius: 6px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+ }
+ .label { flex: 1; padding-right: 12px; }
+    .controls { display:flex; gap:6px; }
+    .btn {
+      border: none;
+      background: #e9eef8;
+      padding: 6px 9px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+ 
+    .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .btn:hover:not(:disabled) { background:#d6e2ff; }
+    .up { transform: translateY(-1px); }
+    .down { transform: translateY(1px); }
+ 
+    p.hint { color:#666; font-size:14px; margin-top: 10px; } */
+ 
+    /* 28 NUMBER TASK */
+ 
+     /* .tab-container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+      overflow: hidden;
+    }
+ 
+     .tab-header {
+      display: flex;
+      background: #e9eef5;
+      border-bottom: 1px solid #ccc;
+      padding: 10px;
+      gap: 10px;
+     
+    }
+ 
+    .tab-header button {
+      flex: 1;
+      padding: 12px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+ 
+     .tab-header button:hover {
+      background: #dbe4f0;
+    }
+ 
+     .tab-header button.active {
+      background: white;
+      font-weight: bold;
+      color: #007bff;
+      border-bottom: 2px solid #007bff;
+    }
+ 
+     .tab-content {
+      padding: 20px;
+      display: none;
+      animation: fadeIn 0.4s ease;
+    }
+ 
+      .tab-content.active {
+      display: block;
+    }
+ 
+     @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    } */
+
+
+
+
