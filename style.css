@@ -212,8 +212,6 @@ button:hover {
   background: #0056b3;
 } */
 
-
-
 /*  8 NUMBER TASK */
 
 /* body {
@@ -479,8 +477,6 @@ li:hover {
   background-color: antiquewhite;
 } */
 
-
-
 /*  13 NUMBER TASK */
 
 /* .star {
@@ -499,7 +495,6 @@ li:hover {
   margin: auto;
   width: 236px;
 } */
-
 
 /*  14 NUMBER TASK */
 
@@ -539,10 +534,7 @@ button {
     border-radius: 3px;
 }  */
 
-
-
 /*  15 NUMBER TASK */
-
 
 /* 
  #ag-container{
@@ -571,7 +563,7 @@ button {
 }  */
 
 /*  16 NUMBER TASK */
- /* .navbar {
+/* .navbar {
   display: flex;
   gap: 20px;
   background-color: #f0f0f0;
@@ -647,7 +639,6 @@ button:hover {
 
 /* 18 NUMBER TASK  */
 
-
 /* .profile-container {
   position: absolute;
   display: inline-block;
@@ -691,9 +682,9 @@ button:hover {
   background-color: #007bff;
   color: white;
 } */
- 
+
 /* 19 NUMBER TASK  */
- 
+
 /* #avatar {
   width: 50px;
   height: 50px;
@@ -732,9 +723,9 @@ button:hover {
   background-color: #007bff;
   color: white;
 } */
- 
+
 /* 20 NUMBER TASK */
- /* button{
+/* button{
   margin-top: 60px;
   padding: 4px 22px;
   border: none;
@@ -759,10 +750,9 @@ button:hover {
 #messageBanner.show {
   opacity:1;
 }  */
- 
- 
+
 /* 21 NUMBER TASK */
- 
+
 /* #searchBox{
   width: 250px;
   padding: 8px;
@@ -783,13 +773,10 @@ button:hover {
   background-color: #f0f8ff;
   width: 250px;
 }  */
- 
-
 
 /* 22 NUMBER TASK */
- 
 
- ul {
+/* ul {
   list-style: none;
   padding: 0;
 }
@@ -803,11 +790,10 @@ input[type="checkbox"] {
   transform: scale(1.2);
   margin-right: 8px;
  
-} 
- 
- 
+}  */
+
 /* 23 NUMBER TASK */
- 
+
 /* label {
   font-size: 18px;
   margin-bottom: 5px;
@@ -825,7 +811,7 @@ input[type="checkbox"] {
 p{
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 } */
- 
+
 /* 24 NUMBER TASK */
 /* h2{
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
@@ -843,7 +829,7 @@ input[type="range"] {
   color: #007bff;
  
 } */
- 
+
 /* 25 NUMBER TASK */
 /* .form-step {
   display: none;
@@ -876,10 +862,9 @@ button:hover {
 label{
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 } */
- 
+
 /* 26 NUMBER TASK */
- 
- 
+
 /* .modal {
   display: none;
   position: fixed;
@@ -939,10 +924,10 @@ input[type="email"] {
   border-radius: 5px;
   border: 1px solid #ccc;
 } */
- 
+
 /* 27 NUMBER TASK */
- 
- /* body { font-family: Arial, sans-serif; padding: 30px; background:#93a7c5;}
+
+/* body { font-family: Arial, sans-serif; padding: 30px; background:#93a7c5;}
  h2{
   color: aqua;
  }
@@ -980,10 +965,10 @@ input[type="email"] {
     .down { transform: translateY(1px); }
  
     p.hint { color:#666; font-size:14px; margin-top: 10px; } */
- 
-    /* 28 NUMBER TASK */
- 
-     /* .tab-container {
+
+/* 28 NUMBER TASK */
+
+/* .tab-container {
       max-width: 600px;
       margin: auto;
       background: white;
@@ -1037,6 +1022,233 @@ input[type="email"] {
       to {opacity: 1;}
     } */
 
+/* 29 NUMBER TASK */
 
+/* body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  padding: 40px;
+  text-align: center;
+}
 
+.code-box {
+  background: #222;
+  color: #00ff90;
+  padding: 15px;
+  border-radius: 8px;
+  width: 400px;
+  margin: auto;
+  font-family: Consolas, monospace;
+  position: relative;
+}
 
+button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #005fcc;
+} */
+
+/* 30 NUMBER TASK */
+
+/* body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fa;
+  margin: 0;
+  padding: 0;
+}
+h2 {
+  text-align: center;
+  padding: 20px 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+  margin: auto;
+  padding: 20px;
+  max-width: 600px;
+}
+
+.post {
+  background: rgb(255, 255, 255);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.post:hover {
+  transform: translateY(-3px);
+}
+
+.loader {
+  text-align: center;
+  color: #555;
+  font-size: 18px;
+  padding: 20px;
+  display: none;
+} */
+
+/* 31 NUMBER TASK  */
+
+/* 
+.calculator {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 320px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin: 10px 0 5px;
+}
+
+select,
+input[type="radio"] {
+  margin-top: 5px;
+}
+
+.total {
+  margin-top: 20px;
+  padding: 12px;
+  background: #e9f5e9;
+  border-radius: 6px;
+  font-size: 18px;
+  text-align: center;
+  font-weight: bold;
+  color: #007b00;
+} */
+
+/* 32 NUMBER TASK  */
+
+/* body{
+      background-color: lab(96.18% -2.56 7.21);
+            height: 100vh;
+            justify-content: center;
+      align-items: center;
+ 
+    }
+ 
+    h2{
+      font-family: Arial, Helvetica, sans-serif;
+      text-align: center;
+      color: hsl(160, 100%, 2%);
+    }
+    .converter{
+      background: white;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px ;
+      width: 300px;
+      text-align: center;
+    }
+      input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+ 
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+      text-align: left;
+    } */
+
+/* 33 NUMBER TASK  */
+
+/* body {
+      font-family: Arial, sans-serif;
+      background: #f4f6fb;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+ 
+    .timer-container {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+ 
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+ 
+    .countdown {
+      font-size: 36px;
+      font-weight: bold;
+      color: #d32f2f;
+    } */
+
+/* 35 NUMBER TASK  */
+
+/* body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+ 
+  .bmi-calculator {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    width: 320px;
+  }
+ 
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+ 
+  label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+  }
+ 
+  input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    box-sizing: border-box;
+  }
+ 
+  .result {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+  }
+      */

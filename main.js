@@ -569,3 +569,186 @@ tabLinks.forEach((link) => {
     document.getElementById(link.dataset.tab).classList.add("active");
   });
 });
+
+
+//29 NUMBER TASk
+
+
+const copyBtn = document.getElementById("copyBtn");
+const codeBox = document.getElementById("codeBox");
+
+copyBtn.addEventListener("click", () => {
+  const textToCopy = codeBox.innerText;
+  navigator.clipboard.writeText(textToCopy);
+
+  copyBtn.innerText = "Copied!";
+
+  setTimeout(() => {
+    copyBtn.innerText = "Copy Code";
+  }, 1000);
+});
+
+
+
+ //  30 NUMBER TASK
+
+
+const postContainer = document.getElementById("postContainer");
+const loader = document.getElementById("loader");
+
+let postCount = 0;
+
+function createPosts(num) {
+  for(let i=0; i<num ; i++){
+     postCount++;
+     const post = document.createElement("div");
+     post.classList.add("post");
+     post.innerHTML =`<h3> post ${postCount} </h3>
+     <p>This is a sample post content for number ${postCount}.
+     Keep scrolling for more posts!</p>`;
+     postContainer.appendChild(post);
+  }
+}
+
+createPosts(5);
+
+window.addEventListener("scroll", () => {
+  if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 10) {
+    loader.style.display = "block";
+
+    setTimeout(() => {
+      loader.style.display = "none";
+      createPosts(5);
+    }, 1500);
+  }
+});
+
+
+
+//31 NUMBER TASK
+
+
+const a = document.getElementById("quantity");
+const b = document.querySelector("#totalPrice");
+const c = document.querySelectorAll("input[name = 'product' ] ");
+
+let price = 0;
+c.forEach(radio =>{
+    radio.addEventListener("change",()=>{
+        price = parseInt(radio.value);
+       total()
+
+    })
+
+} )
+
+a.addEventListener("change",()=>{
+ total()
+})
+
+function total (){
+    const q = parseInt(a.value);
+    const total = price*q;
+    b.textContent = `Total: $${total || 0}`;
+
+}
+
+
+
+
+//32 NUMBER TASK
+
+
+  const celsiusInput = document.getElementById("celsius");
+    const fahrenheitInput = document.getElementById("fahrenheit");
+
+    // Celsius → Fahrenheit
+    celsiusInput.addEventListener("input", () => {
+      const c = parseFloat(celsiusInput.value);
+      if (!isNaN(c)) {
+        fahrenheitInput.value = (c * 9/5 + 32).toFixed(2);
+      } else {
+        fahrenheitInput.value = "";
+      }
+    });
+
+    // Fahrenheit → Celsius
+    fahrenheitInput.addEventListener("input", () => {
+      const f = parseFloat(fahrenheitInput.value);
+      if (!isNaN(f)) {
+        celsiusInput.value = ((f - 32) * 5/9).toFixed(2);
+      } else {
+        celsiusInput.value = "";
+      }
+    });
+
+
+
+//33 NUMBER TASK
+
+
+
+const countdownEl = document.getElementById("countdownTimer");
+
+let timeLeft = 3600;
+
+function formatTime(seconds) {
+  const hrs = Math.floor(seconds / 3600);
+  const mins = Math.floor((seconds % 3600) / 60);
+  const secs = seconds % 60;
+  return `${String(hrs).padStart(2, "0")}:${String(mins).padStart(
+    2,
+    "0"
+  )}:${String(secs).padStart(2, "0")}`;
+}
+
+// Initial display
+countdownEl.textContent = formatTime(timeLeft);
+
+// Countdown function
+const timerInterval = setInterval(() => {
+  timeLeft--;
+  countdownEl.textContent = formatTime(timeLeft);
+
+  if (timeLeft <= 0) {
+    clearInterval(timerInterval);
+    countdownEl.textContent = "Sale Ended!";
+  }
+}, 1000);
+
+
+
+
+// 35 NUMBER TASK
+
+
+ document.addEventListener('DOMContentLoaded', () => {
+  const weightInput = document.getElementById('weight');
+  const heightInput = document.getElementById('height');
+  const bmiResult = document.getElementById('bmiResult');
+
+  function calculateBMI() {
+    const weight = parseFloat(weightInput.value);
+    const height = parseFloat(heightInput.value);
+
+    if (!weight || !height) {
+      bmiResult.textContent = "BMI: - | Category: -";
+      return;
+    }
+
+    const heightMeters = height / 100;
+    const bmi = weight / (heightMeters * heightMeters);
+    const bmiRounded = bmi.toFixed(2);
+
+    let category = "";
+    if (bmi < 18.5) category = "Underweight";
+    else if (bmi < 25) category = "Normal";
+    else if (bmi < 30) category = "Overweight";
+    else category = "Obese";
+
+    bmiResult.textContent = `BMI: ${bmiRounded} | Category: ${category}`;
+  }
+
+  weightInput.addEventListener('input', calculateBMI);
+  heightInput.addEventListener('input', calculateBMI);
+});
