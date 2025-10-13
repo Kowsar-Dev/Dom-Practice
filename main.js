@@ -570,9 +570,7 @@ tabLinks.forEach((link) => {
   });
 });
 
-
 //29 NUMBER TASk
-
 
 const copyBtn = document.getElementById("copyBtn");
 const codeBox = document.getElementById("codeBox");
@@ -588,10 +586,7 @@ copyBtn.addEventListener("click", () => {
   }, 1000);
 });
 
-
-
  //  30 NUMBER TASK
-
 
 const postContainer = document.getElementById("postContainer");
 const loader = document.getElementById("loader");
@@ -623,10 +618,7 @@ window.addEventListener("scroll", () => {
   }
 });
 
-
-
 //31 NUMBER TASK
-
 
 const a = document.getElementById("quantity");
 const b = document.querySelector("#totalPrice");
@@ -653,40 +645,32 @@ function total (){
 
 }
 
-
-
-
 //32 NUMBER TASK
 
+const celsiusInput = document.getElementById("celsius");
+const fahrenheitInput = document.getElementById("fahrenheit");
 
-  const celsiusInput = document.getElementById("celsius");
-    const fahrenheitInput = document.getElementById("fahrenheit");
+// Celsius → Fahrenheit
+celsiusInput.addEventListener("input", () => {
+  const c = parseFloat(celsiusInput.value);
+  if (!isNaN(c)) {
+    fahrenheitInput.value = ((c * 9) / 5 + 32).toFixed(2);
+  } else {
+    fahrenheitInput.value = "";
+  }
+});
 
-    // Celsius → Fahrenheit
-    celsiusInput.addEventListener("input", () => {
-      const c = parseFloat(celsiusInput.value);
-      if (!isNaN(c)) {
-        fahrenheitInput.value = (c * 9/5 + 32).toFixed(2);
-      } else {
-        fahrenheitInput.value = "";
-      }
-    });
-
-    // Fahrenheit → Celsius
-    fahrenheitInput.addEventListener("input", () => {
-      const f = parseFloat(fahrenheitInput.value);
-      if (!isNaN(f)) {
-        celsiusInput.value = ((f - 32) * 5/9).toFixed(2);
-      } else {
-        celsiusInput.value = "";
-      }
-    });
-
-
+// Fahrenheit → Celsius
+fahrenheitInput.addEventListener("input", () => {
+  const f = parseFloat(fahrenheitInput.value);
+  if (!isNaN(f)) {
+    celsiusInput.value = (((f - 32) * 5) / 9).toFixed(2);
+  } else {
+    celsiusInput.value = "";
+  }
+});
 
 //33 NUMBER TASK
-
-
 
 const countdownEl = document.getElementById("countdownTimer");
 
@@ -716,16 +700,27 @@ const timerInterval = setInterval(() => {
   }
 }, 1000);
 
+//34 NUMBER TASK
+
+const progressBar = document.getElementById("progressBar");
+
+window.addEventListener("scroll", () => {
+  const scrollTop = window.scrollY; // how much user scrolled
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight; // total scrollable height
+  const scrollPercent = (scrollTop / docHeight) * 100; // percentage
+
+  progressBar.style.width = scrollPercent + "%";
+});
 
 
 
 // 35 NUMBER TASK
 
 
- document.addEventListener('DOMContentLoaded', () => {
-  const weightInput = document.getElementById('weight');
-  const heightInput = document.getElementById('height');
-  const bmiResult = document.getElementById('bmiResult');
+document.addEventListener("DOMContentLoaded", () => {
+  const weightInput = document.getElementById("weight");
+  const heightInput = document.getElementById("height");
+  const bmiResult = document.getElementById("bmiResult");
 
   function calculateBMI() {
     const weight = parseFloat(weightInput.value);
@@ -749,6 +744,754 @@ const timerInterval = setInterval(() => {
     bmiResult.textContent = `BMI: ${bmiRounded} | Category: ${category}`;
   }
 
-  weightInput.addEventListener('input', calculateBMI);
-  heightInput.addEventListener('input', calculateBMI);
+  weightInput.addEventListener("input", calculateBMI);
+  heightInput.addEventListener("input", calculateBMI);
+});
+
+
+
+// 36 NUMBER TASK
+
+
+const hamburger = document.getElementById("hamburger");
+const sidebar = document.getElementById("sidebar");
+const body = document.body;
+
+hamburger.addEventListener("click", () => {
+  sidebar.classList.toggle("open");
+});
+document.addEventListener("click", (e) => {
+  if (!sidebar.contains(e.target) && !hamburger.contains(e.target)) {
+    sidebar.classList.remove("open");
+  }
+});
+
+
+
+// 38 NUMBER TASK
+
+(function () {
+  const dropArea = document.getElementById("dropArea");
+  const fileInput = document.getElementById("fileInput");
+  const fileList = document.getElementById("fileList");
+  const chooseBtn = document.getElementById("chooseBtn");
+  const statusText = document.getElementById("statusText");
+
+  // internal array to hold files (File objects)
+  let filesStore = [];
+
+  // helpers
+  function humanFileSize(bytes) {
+    const thresh = 1024;
+    if (Math.abs(bytes) < thresh) return bytes + " B";
+    const units = ["KB", "MB", "GB", "TB", "PB", "EB", "ZB", "YB"];
+    let u = -1;
+    do {
+      bytes /= thresh;
+      ++u;
+    } while (Math.abs(bytes) >= thresh && u < units.length - 1);
+    return bytes.toFixed(1) + " " + units[u];
+  }
+
+  function updateStatus() {
+    if (filesStore.length === 0) {
+      statusText.textContent = "No files selected";
+    } else {
+      statusText.textContent =
+        filesStore.length +
+        " file" +
+        (filesStore.length > 1 ? "s" : "") +
+        " selected";
+    }
+  }
+
+  function renderFileList() {
+    fileList.innerHTML = "";
+    if (filesStore.length === 0) return;
+    filesStore.forEach((f, idx) => {
+      const li = document.createElement("li");
+      li.className = "file-item";
+      li.innerHTML = `
+        <div class="file-meta">
+          <div>
+            <div class="file-name">${escapeHtml(f.name)}</div>
+            <div class="file-size">${humanFileSize(f.size)}</div>
+          </div>
+        </div>
+        <div>
+          <button class="remove-btn" data-index="${idx}" aria-label="Remove ${escapeHtml(
+        f.name
+      )}">Remove</button>
+        </div>
+      `;
+      fileList.appendChild(li);
+    });
+    updateStatus();
+  }
+
+  // sanitize small text for insertion
+  function escapeHtml(str) {
+    return str.replace(/[&<>"']/g, function (m) {
+      return {
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;",
+      }[m];
+    });
+  }
+
+  // add files (FileList or Array)
+  function addFiles(newFiles) {
+    // convert FileList -> array and append
+    const arr = Array.from(newFiles);
+    // simple dedupe by name+size+lastModified
+    arr.forEach((f) => {
+      const exists = filesStore.some(
+        (existing) =>
+          existing.name === f.name &&
+          existing.size === f.size &&
+          existing.lastModified === f.lastModified
+      );
+      if (!exists) filesStore.push(f);
+    });
+    renderFileList();
+  }
+
+  // remove file by index
+  fileList.addEventListener("click", (e) => {
+    if (e.target.classList.contains("remove-btn")) {
+      const idx = Number(e.target.dataset.index);
+      if (!Number.isNaN(idx)) {
+        filesStore.splice(idx, 1);
+        renderFileList();
+      }
+    }
+  });
+
+  // click to open native picker
+  chooseBtn.addEventListener("click", () => fileInput.click());
+  dropArea.addEventListener("click", () => fileInput.click());
+
+  // file input change
+  fileInput.addEventListener("change", (e) => {
+    addFiles(e.target.files);
+    // reset input so same file can be chosen again if removed
+    fileInput.value = "";
+  });
+
+  // Drag & Drop events
+  ["dragenter", "dragover"].forEach((evt) => {
+    dropArea.addEventListener(evt, (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      dropArea.classList.add("highlight");
+    });
+  });
+
+  ["dragleave", "dragend", "drop"].forEach((evt) => {
+    dropArea.addEventListener(evt, (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      // if leaving to outside, remove highlight
+      // for drop we also remove
+      if (evt === "drop" || evt === "dragleave" || evt === "dragend") {
+        dropArea.classList.remove("highlight");
+      }
+    });
+  });
+
+  // handle drop
+  dropArea.addEventListener("drop", (e) => {
+    const dt = e.dataTransfer;
+    if (!dt) return;
+    // dt.files is a FileList
+    addFiles(dt.files);
+  });
+
+  // keyboard accessibility: Enter or Space opens file picker
+  dropArea.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      fileInput.click();
+    }
+  });
+
+  // optional: support paste (Ctrl+V) to drop files (some browsers)
+  window.addEventListener("paste", (e) => {
+    if (
+      e.clipboardData &&
+      e.clipboardData.files &&
+      e.clipboardData.files.length
+    ) {
+      addFiles(e.clipboardData.files);
+    }
+  });
+
+  // initial render
+  renderFileList();
+})();
+
+
+
+// 39 NUMBER TASK
+
+
+
+// ধরো HTML element গুলো ধরছি
+
+const colorInput = document.getElementById("themeColor");
+
+const previewBox = document.getElementById("previewBox");
+
+const buttons = previewBox.querySelectorAll("button");
+
+// যখন কালার চেঞ্জ হবে
+
+colorInput.addEventListener("input", () => {
+  const color = colorInput.value;
+
+  // প্রিভিউ বক্সের ব্যাকগ্রাউন্ড চেঞ্জ
+
+  previewBox.style.background = color;
+
+  // contrast হিসাব করে টেক্সট কালার ঠিক করা
+
+  const textColor = getContrastColor(color);
+
+  previewBox.style.color = textColor;
+
+  // বাটন কালারও টেক্সট অনুযায়ী পরিবর্তন করা
+
+  buttons.forEach((btn) => {
+    btn.style.background = textColor;
+
+    btn.style.color = color;
+  });
+});
+
+// contrast color বের করার function (light/dark detection)
+
+function getContrastColor(hex) {
+  const r = parseInt(hex.substr(1, 2), 16);
+
+  const g = parseInt(hex.substr(3, 2), 16);
+
+  const b = parseInt(hex.substr(5, 2), 16);
+
+  const brightness = (r * 299 + g * 587 + b * 114) / 1000;
+
+  return brightness > 155 ? "#000000" : "#FFFFFF";
+}
+
+
+
+// 40 NUMBER TASK
+
+
+
+const navbar = document.getElementById("navbar");
+
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 100) {
+    navbar.classList.add("sticky");
+  } else {
+    navbar.classList.remove("sticky");
+  }
+});
+
+// 41 NUMBER TASK
+
+let highlightBtn = document.getElementById("highlightBtn");
+
+let textContent = document.getElementById("textContent"); // ঠিক করা
+
+highlightBtn.addEventListener("click", () => {
+  let selection = window.getSelection();
+
+  if (selection.rangeCount > 0) {
+    let range = selection.getRangeAt(0);
+
+    // Check if selection is inside the content div
+
+    if (textContent.contains(range.commonAncestorContainer)) {
+      let span = document.createElement("span"); // comma বাদ দিলাম
+
+      span.className = "highlight";
+
+      range.surroundContents(span);
+
+      // Clear selection
+
+      selection.removeAllRanges();
+    }
+  }
+});
+
+
+
+ // 42 NUMBER TASK
+
+
+
+let textEditor = document.getElementById("textEditor");
+
+let stats = document.getElementById("stats");
+
+function updateStatus() {
+
+  let text = textEditor.value;
+
+  let words = text.trim() === "" ? 0 : text.trim().split(/\s+/).length;
+
+  let chars = text.length;
+
+  let readingTime = Math.ceil(words / 200);
+
+  stats.textContent = `words : ${words} | Characters: ${chars} | Reading Time: ${readingTime} min`
+
+};
+
+ textEditor.addEventListener('input', updateStatus);
+
+//43 NUMBER TASK
+
+let notes = document.getElementById('notes');
+
+let statuse = document.getElementById('statuse');
+
+let timeoutId;
+
+notes.addEventListener('input', () => {
+
+  statuse.textContent = "Saving...";
+
+  statuse.classList.remove('saved');
+
+  clearTimeout(timeoutId);
+
+  timeoutId = setTimeout(() => {
+
+    statuse.textContent = "All changes saved ✓";
+
+    statuse.classList.add('saved');
+
+  }, 2000);
+
+});
+
+
+
+//44 NUMBER TASK
+
+
+
+let ttsBtn = document.getElementById('ttsBtn');
+
+let article = document.getElementById("article");
+
+let paragraphs = article.querySelectorAll("p");
+
+let utterance = null;
+
+let currentIndex = 0;
+
+function readParagraph(index) {
+
+  if (index >= paragraphs.length) {
+
+    ttsBtn.textContent = "Read Aloud";
+
+    currentIndex = 0;
+
+    return;
+
+  }
+
+  let text = paragraphs[index].textContent;
+
+  utterance = new SpeechSynthesisUtterance(text);
+
+  // Highlight current paragraph
+
+  paragraphs.forEach(p => p.classList.remove('highlight'));
+
+  paragraphs[index].classList.add('highlight');
+
+  utterance.onend = () => {
+
+    readParagraph(index + 1);
+
+  };
+
+  speechSynthesis.speak(utterance);
+
+}
+
+ttsBtn.addEventListener('click', () => {
+
+  if (speechSynthesis.speaking) {
+
+    speechSynthesis.cancel(); // Stop reading
+
+    ttsBtn.textContent = "Read Aloud";
+
+    paragraphs.forEach(p => p.classList.remove('highlight'));
+
+    currentIndex = 0;
+
+  } else {
+
+    ttsBtn.textContent = "Stop Reading";
+
+    readParagraph(currentIndex);
+
+  }
+
+});
+
+
+
+//45 NUMBER TASK
+
+
+
+function parseMarkdown(mdText) {
+
+  let html = mdText;
+
+  // Headers
+
+  html = html.replace(/^### (.*$)/gim, '<h3>$1</h3>');
+
+  html = html.replace(/^## (.*$)/gim, '<h2>$1</h2>');
+
+  html = html.replace(/^# (.*$)/gim, '<h1>$1</h1>');
+
+  // Bold **text**
+
+  html = html.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+
+  // Italic *text*
+
+  html = html.replace(/\*(.*?)\*/g, '<em>$1</em>');
+
+  // Inline code `code`
+
+  html = html.replace(/`(.*?)`/g, '<code>$1</code>');
+
+  // Line breaks
+
+  html = html.replace(/\n/g, '<br>');
+
+  return html;
+
+}
+
+const markdownInput = document.getElementById('markdownInput');
+
+const markdownPreview = document.getElementById('markdownPreview');
+
+markdownInput.addEventListener('input', () => {
+
+  const mdText = markdownInput.value;
+
+  markdownPreview.innerHTML = parseMarkdown(mdText);
+
+});
+
+
+
+//46 NUMBER TASK
+
+
+
+const table = document.getElementById("employeeTable");
+
+const headers = table.querySelectorAll("th");
+
+let sortDirection = {};
+
+headers.forEach((header, index) => {
+  sortDirection[index] = "asc";
+
+  header.addEventListener("click", () => {
+    const tbody = table.querySelector("tbody");
+
+    const rows = Array.from(tbody.querySelectorAll("tr"));
+
+    const columnType = header.dataset.column; // name, department, salary
+
+    const dir = sortDirection[index];
+
+    rows.sort((a, b) => {
+      let cellA = a.cells[index].textContent;
+
+      let cellB = b.cells[index].textContent;
+
+      // Convert salary to number
+
+      if (columnType === "salary") {
+        cellA = Number(cellA);
+
+        cellB = Number(cellB);
+      }
+
+      if (cellA < cellB) return dir === "asc" ? -1 : 1;
+
+      if (cellA > cellB) return dir === "asc" ? 1 : -1;
+
+      return 0;
+    });
+
+    // Remove existing rows
+
+    tbody.innerHTML = "";
+
+    // Append sorted rows
+
+    rows.forEach((row) => tbody.appendChild(row));
+
+    // Toggle sort direction
+
+    sortDirection[index] = dir === "asc" ? "desc" : "asc";
+
+    // Update arrow
+
+    headers.forEach((h) => (h.querySelector(".arrow").textContent = ""));
+
+    header.querySelector(".arrow").textContent =
+      sortDirection[index] === "asc" ? "↑" : "↓";
+  });
+});
+
+
+
+//47 NUMBER TASK
+
+
+
+const table = document.getElementById("inventoryTable");
+
+table.addEventListener("click", (e) => {
+  const cell = e.target;
+
+  if (cell.tagName.toLowerCase() !== "td") return;
+
+  if (cell.classList.contains("editing")) return; // Already editing
+
+  const originalText = cell.textContent;
+
+  cell.classList.add("editing");
+
+  const input = document.createElement("input");
+
+  input.type = "text";
+
+  input.value = originalText;
+
+  cell.textContent = "";
+
+  cell.appendChild(input);
+
+  input.focus();
+
+  // Save on Enter
+
+  input.addEventListener("keydown", (event) => {
+    if (event.key === "Enter") {
+      cell.textContent = input.value;
+
+      cell.classList.remove("editing");
+    }
+  });
+
+  // Save on click outside
+
+  input.addEventListener("blur", () => {
+    cell.textContent = input.value;
+
+    cell.classList.remove("editing");
+  });
+});
+
+
+
+// 48 NUMBER TASK
+
+
+
+const posts = Array.from({ length: 49 }, (_, i) => `Blog Post #${i + 1}`);
+
+const postsPerPage = 10;
+
+let currentPage = 1;
+
+const postsContainer = document.getElementById("postsContainer");
+
+const pagination = document.getElementById("pagination");
+
+function renderPosts(page) {
+  postsContainer.innerHTML = "";
+
+  const start = (page - 1) * postsPerPage;
+
+  const end = start + postsPerPage;
+
+  const pagePosts = posts.slice(start, end);
+
+  pagePosts.forEach((post) => {
+    const div = document.createElement("div");
+
+    div.className = "post";
+
+    div.textContent = post;
+
+    postsContainer.appendChild(div);
+  });
+}
+
+function renderPagination() {
+  pagination.innerHTML = "";
+
+  const pageCount = Math.ceil(posts.length / postsPerPage);
+
+  for (let i = 1; i <= pageCount; i++) {
+    const btn = document.createElement("button");
+
+    btn.textContent = i;
+
+    if (i === currentPage) btn.classList.add("active");
+
+    btn.addEventListener("click", () => {
+      currentPage = i;
+
+      renderPosts(currentPage);
+
+      renderPagination();
+    });
+
+    pagination.appendChild(btn);
+  }
+}
+
+// Initial render
+
+renderPosts(currentPage);
+
+renderPagination();
+
+// 49 NUMBER TASK
+
+const jobContainer = document.getElementById("jobContainer");
+
+const locationFilters = document.querySelectorAll(".location");
+
+const jobTypeFilters = document.querySelectorAll(".jobType");
+
+const salaryFilters = document.querySelectorAll(".salary");
+
+function filterJobs() {
+  const selectedLocations = Array.from(locationFilters)
+    .filter((cb) => cb.checked)
+    .map((cb) => cb.value);
+
+  const selectedJobTypes = Array.from(jobTypeFilters)
+    .filter((cb) => cb.checked)
+    .map((cb) => cb.value);
+
+  const selectedSalaries = Array.from(salaryFilters)
+    .filter((cb) => cb.checked)
+    .map((cb) => cb.value);
+
+  const jobs = jobContainer.querySelectorAll(".job-card");
+
+  jobs.forEach((job) => {
+    const jobLocation = job.dataset.location;
+
+    const jobType = job.dataset.jobtype;
+
+    const salary = Number(job.dataset.salary);
+
+    let salaryMatch =
+      selectedSalaries.length === 0 ||
+      selectedSalaries.some((range) => {
+        const [min, max] = range.split("-").map(Number);
+
+        return salary >= min && salary <= max;
+      });
+
+    const show =
+      (selectedLocations.length === 0 ||
+        selectedLocations.includes(jobLocation)) &&
+      (selectedJobTypes.length === 0 || selectedJobTypes.includes(jobType)) &&
+      salaryMatch;
+
+    job.classList.toggle("hidden", !show);
+  });
+}
+
+// Attach event listeners
+
+[...locationFilters, ...jobTypeFilters, ...salaryFilters].forEach((cb) => {
+  cb.addEventListener("change", filterJobs);
+});
+
+// Initial render
+
+filterJobs();
+
+
+
+// 50 NUMBER TASK
+
+
+
+function updateProgress(task) {
+  const children = task.querySelectorAll(".child");
+
+  const total = children.length;
+
+  const completed = Array.from(children).filter((cb) => cb.checked).length;
+
+  // Check/uncheck parent based on all children
+
+  const parentCheckbox = task.querySelector(".parent");
+
+  parentCheckbox.checked = completed === total;
+
+  const percent = Math.round((completed / total) * 100);
+
+  const progressDiv = task.querySelector(".progress");
+
+  progressDiv.textContent = `${completed}/${total} tasks complete - ${percent}%`;
+}
+
+// Event listener for child checkboxes
+
+const childCheckboxes = document.querySelectorAll(".child");
+
+childCheckboxes.forEach((cb) => {
+  cb.addEventListener("change", (e) => {
+    const task = e.target.closest(".task");
+
+    updateProgress(task);
+  });
+});
+
+// Optional: parent checkbox toggles all children
+
+const parentCheckboxes = document.querySelectorAll(".parent");
+
+parentCheckboxes.forEach((cb) => {
+  cb.addEventListener("change", (e) => {
+    const task = e.target.closest(".task");
+
+    const children = task.querySelectorAll(".child");
+
+    children.forEach((child) => (child.checked = cb.checked));
+
+    updateProgress(task);
+  });
 });
