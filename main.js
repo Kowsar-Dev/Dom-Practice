@@ -702,19 +702,20 @@ const timerInterval = setInterval(() => {
 
 //34 NUMBER TASK
 
-const progressBar = document.getElementById("progressBar");
+const progressBar1 = document.getElementById("progressBar");
 
 window.addEventListener("scroll", () => {
   const scrollTop = window.scrollY; // how much user scrolled
   const docHeight = document.documentElement.scrollHeight - window.innerHeight; // total scrollable height
   const scrollPercent = (scrollTop / docHeight) * 100; // percentage
 
-  progressBar.style.width = scrollPercent + "%";
+  progressBar1.style.width = scrollPercent + "%";
 });
 
 
 
 // 35 NUMBER TASK
+
 
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -753,6 +754,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // 36 NUMBER TASK
 
 
+
 const hamburger = document.getElementById("hamburger");
 const sidebar = document.getElementById("sidebar");
 const body = document.body;
@@ -767,8 +769,37 @@ document.addEventListener("click", (e) => {
 });
 
 
+// 37 NUMBER TASK
+
+const galleryImages = document.querySelectorAll('.gallery img');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const closeBtn = document.getElementById('closeBtn');
+
+    // When a thumbnail is clicked
+    galleryImages.forEach(img => {
+      img.addEventListener('click', () => {
+        lightbox.style.display = 'flex';
+        lightboxImg.src = img.src.replace('/300/200', '/1000/700'); // Larger version
+      });
+    });
+
+    // Close button
+    closeBtn.addEventListener('click', () => {
+      lightbox.style.display = 'none';
+    });
+
+    // Click outside image to close
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) {
+        lightbox.style.display = 'none';
+      }
+    });
+
 
 // 38 NUMBER TASK
+
+
 
 (function () {
   const dropArea = document.getElementById("dropArea");
@@ -939,7 +970,7 @@ document.addEventListener("click", (e) => {
 
 
 
-// ধরো HTML element গুলো ধরছি
+
 
 const colorInput = document.getElementById("themeColor");
 
@@ -1055,7 +1086,11 @@ function updateStatus() {
 
  textEditor.addEventListener('input', updateStatus);
 
+
+
 //43 NUMBER TASK
+
+
 
 let notes = document.getElementById('notes');
 
@@ -1080,6 +1115,7 @@ notes.addEventListener('input', () => {
   }, 2000);
 
 });
+
 
 
 
@@ -1150,6 +1186,8 @@ ttsBtn.addEventListener('click', () => {
   }
 
 });
+
+
 
 
 
@@ -1382,7 +1420,11 @@ renderPosts(currentPage);
 
 renderPagination();
 
+
+
 // 49 NUMBER TASK
+
+
 
 const jobContainer = document.getElementById("jobContainer");
 
@@ -1444,6 +1486,7 @@ filterJobs();
 
 
 
+
 // 50 NUMBER TASK
 
 
@@ -1495,3 +1538,7 @@ parentCheckboxes.forEach((cb) => {
     updateProgress(task);
   });
 });
+
+
+
+
